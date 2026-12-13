@@ -1,5 +1,11 @@
 # Prompts do Claude Fable 5.2
 
+[![Dei Uma Imagem pro Claude Fable 5.2 e Ele Fez Uma Landing Page Inteira](https://i.ytimg.com/vi/2n5v7WFm-xs/hqdefault.jpg)](https://www.youtube.com/watch?v=2n5v7WFm-xs)
+
+**Vídeo:** [Dei Uma Imagem pro Claude Fable 5.2 e Ele Fez Uma Landing Page Inteira](https://www.youtube.com/watch?v=2n5v7WFm-xs)
+
+por Kauã Miguel · [kc1t.com](https://kc1t.com) · [YouTube @kc_1t](https://www.youtube.com/@kc_1t)
+
 Os prompts e os sites do vídeo **"Dei Uma Imagem pro Claude Fable 5.2 e Ele Fez Uma Landing Page Inteira"** do canal [Kauã Miguel - Dev](https://youtube.com/@kc_1t).
 
 Tudo foi feito num chat só do Claude, com o Fable 5.2 escrevendo o código e o [Higgsfield MCP](https://higgsfield.ai/mcp) gerando as imagens, os vídeos e os modelos 3D.
